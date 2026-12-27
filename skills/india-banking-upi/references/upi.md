@@ -38,7 +38,7 @@ NPCI, which runs UPI, announced in July 2024 that the wallet was open to visitor
   - Phone: a foreign number works; no Indian SIM needed.
   - No cash withdrawal, no subscriptions, no payments to people.
   - Unused money: back to the source in 8 to 10 business days, on request in the app.
-- **Mony** (Smart Payment Solutions) [B]: loads from foreign cards. ₹399 a month if inactive or not topped up for 30 days, and ₹399 to close. Its refund terms contradict each other. Nationalities, limits and what happens at visa expiry were not found. Support is by WhatsApp, linked from its homepage.
+- **Mony** (Smart Payment Solutions) [B]: loads from foreign cards. ₹399 a month if inactive or not topped up for 30 days, and ₹399 to close. Its refund terms contradict each other. Nationalities, limits and what happens at visa expiry were not found. Support is by WhatsApp; the number is on its homepage.
 - **IDFC FIRST Bank** and **NamasPay**: named in guides [S]; terms not found.
 
 **Steps**

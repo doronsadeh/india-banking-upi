@@ -31,13 +31,13 @@ Never type card numbers, account numbers, PINs, passwords or one-time codes into
 
 ## Privacy
 
-The author receives none of your data. Read the full [Privacy policy](https://github.com/doronsadeh/india-banking-upi/blob/main/PRIVACY.md).
+The author receives none of your data. Read the full [Privacy policy](PRIVACY.md).
 
 ## If something goes wrong
 
 - **Money was just taken from you:** don't wait for an answer here. Call your bank, then the cybercrime helpline 1930.
 - **The skill doesn't start:** mention "Indian bank" or "UPI" in your question, and check that the plugin is turned on.
-- **A rule is wrong or out of date, or you have a security concern:** open an issue at https://github.com/doronsadeh/india-banking-upi/issues with a link to the official source. Never post passport, card or account numbers or other personal details there.
+- **A rule is wrong or out of date, or you have a security concern:** open an issue in this plugin's GitHub repository, naming the official source. Never post passport, card or account numbers or other personal details there.
 
 ## License
 
