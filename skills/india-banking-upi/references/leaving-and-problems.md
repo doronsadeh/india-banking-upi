@@ -63,7 +63,7 @@ Paid out in foreign currency if it ran no more than 6 months and got no local mo
 
 **If the flight is after the six months end:** close by the six-month date and live on a card and cash after that. Also check the visa: six months of account usually means a stay near 180 days, where many visas cap the stay or require registration. That matters more than the account. Use the india-visa-frro skill if available.
 
-**Local money already received:**
+**Local money already received** (this comes before the closing times in the table above: do not close until the bank has answered):
 - A repayment or transfer from an Indian account or UPI is local money. One sent through a bank from the friend's account abroad is probably not; get the statement entry and ask. [K]
 - No small-amount exception was found, and nothing says that returning the money repairs it. Do not suggest that it does.
 - Tell the bank openly, now, and ask: can you still pay out directly, only the foreign part, or does this need the RBI? What papers, how long, and what if I have left by then?
