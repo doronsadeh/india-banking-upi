@@ -31,7 +31,7 @@ NPCI, which runs UPI, announced in July 2024 that the wallet was open to visitor
 
 - **CheqUPI** (Terrafin, with Transcorp) [B]
   - Nationality: its FAQ excludes Afghanistan, Central African Republic, DR Congo, Guinea-Bissau, Haiti, Iraq, Lebanon, Libya, Mali, Somalia, South Sudan, Sudan, North Korea, Yemen, Myanmar, Iran and Pakistan. Its homepage says only G20 citizens and NRIs are allowed, with the EU counted as one. Ask before relying on it.
-  - Contact, from its FAQ: +91 72044 58787 (call or WhatsApp) or contactus@terrafin.tech, 9:00 to 21:00 India time on weekdays, 10:00 to 19:00 at weekends, in English. Its terms give other numbers, so confirm on the website.
+  - Contact, from its FAQ: +91 72044 58787 (call or WhatsApp), 9:00 to 21:00 India time on weekdays, 10:00 to 19:00 at weekends, in English. Its terms give other numbers, so confirm on the website.
   - Check: original passport, visa and arrival stamp, at a branch or by an agent who comes to you, in about 30 cities and towns. The locations page includes Delhi, Mumbai, Bengaluru, Chennai, Goa, Jaipur, Rishikesh, Varanasi, Dharamshala, Kochi, Pune, Hyderabad, Kolkata and Mysore.
   - Loading fee: about 4% in the FAQ, 2.95% plus tax in an article. No fee per payment.
   - Limits: only ₹5,000 can be **loaded** in the first 24 hours, so that is the real limit on day one. **Payments** by tourists are capped at ₹50,000 for the first 24 hours on Android or 72 on iPhone, with at most 5 payments in the first 24 hours. Then ₹1,00,000 a day and 25 payments in 24 hours. Up to ₹5,00,000 loading a month.

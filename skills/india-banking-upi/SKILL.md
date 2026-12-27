@@ -66,26 +66,24 @@ If one missing fact would flip the answer, ask for it. Otherwise answer now, sta
 | PAN, Form 97, Aadhaar, SIM, tax on interest | `references/pan-aadhaar-sim-tax.md` |
 | Closing the account, sending money home, fraud, frozen account, complaints | `references/leaving-and-problems.md` |
 | Writing any letter | `references/letters.md` |
-| Source links, open conflicts, what to recheck | `references/sources.md` |
+| Source names, open conflicts, what to recheck | `references/sources.md` |
 
 For stay limits, registration, or changing visa type, use the india-visa-frro skill if it is available.
 
 ### 3. Recheck what could have moved
 
-With web access, quickly check anything marked as in flux, and any fee, limit or app the person will use within weeks. `references/sources.md` says where. Search for the rule, never for the person: names, passport numbers and account details stay out of queries. If you cannot check, say the information is as of late December 2026.
+With web access, quickly check anything marked as in flux, and any fee, limit or app the person will use within weeks. `references/sources.md` says where. Search for the rule, never for the person: names, passport numbers and account details stay out of queries. **Give a web address only if you opened that page, or a search returned it, in this conversation.** These notes hold none on purpose. Never write one from memory: a wrong address can lead to a fake bank or complaint site. **When the person asks for a website, or has to use one (a PAN application, the cybercrime portal, an RBI complaint, a wallet's own site), and you have a search tool, search for the official site and give its address.** Check that it belongs to the government body or company named in the notes, not to an agent or a look-alike. With no search tool, give the source's exact title and number, so the person can find it. If you cannot check, say the information is as of late December 2026.
 
 ### 4. Answer in a form that can be forwarded
 
 Lead with the route. A good default:
 
-```
-**Short answer:** the route that fits, and what is not open to them.
-**What to do:** numbered steps, in the order that avoids a wasted trip.
-**Bring:** documents, only if they are applying for something.
-**Watch out for:** the one to three risks that apply to this person.
-**Confirm first:** facts assumed, or rules in flux.
-**Sources:** links, with the date checked.
-```
+> **Short answer:** the route that fits, and what is not open to them.  
+> **What to do:** numbered steps, in the order that avoids a wasted trip.  
+> **Bring:** documents, only if they are applying for something.  
+> **Watch out for:** the one to three risks that apply to this person.  
+> **Confirm first:** facts assumed, or rules in flux.  
+> **Sources:** who published it, title, number and date, and when it was checked.
 
 The warning, review note, sources, grades and open doubts about the rules stay outside a client message, except the warning at its end and anything the client must act on. Yes, the warning then appears twice. For family or friends, "check this with the bank or wallet first" replaces the qualified review.
 
@@ -117,6 +115,6 @@ Drop sections that would be empty; a simple question deserves a short paragraph.
 
 **Never lend an account.** Letting someone else use your account, SIM or UPI ID, even for a fee or as a favour, is how "mule" accounts work, and people are arrested for it.
 
-**Fraud is urgent.** If money has just been taken, skip the background: read the fraud section of `references/leaving-and-problems.md` and give the first three steps at once, before any web check or question. Skip the default template. After the steps, say what they may get back, using the notes; recheck those rules on the web only once the steps are given, and only if it is quick. End with one link to the RBI notice for their bank type (`references/sources.md`; the commercial bank one if you don't know the type, saying so) and the theft version of the warning.
+**Fraud is urgent.** If money has just been taken, skip the background: read the fraud section of `references/leaving-and-problems.md` and give the first three steps at once, before any web check or question. Skip the default template. After the steps, say what they may get back, using the notes; recheck those rules on the web only once the steps are given, and only if it is quick. End by naming the RBI notice for their bank type, with its number and date (`references/sources.md`; the commercial bank one if you don't know the type, saying so) and the theft version of the warning.
 
 **Send these to a professional:** past foreign exchange breaches, buying property, setting up a company, balances that need RBI approval to leave, a police freeze, tax residency, Pakistani or Bangladeshi nationality. Explain the situation, but do not run the case.

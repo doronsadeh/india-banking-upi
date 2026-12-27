@@ -14,7 +14,7 @@ To answer a question or draft a letter, Claude may ask for details such as natio
 
 The skill tells Claude never to ask for or accept card numbers, account numbers, passwords, UPI PINs or one-time codes. Please don't type them.
 
-These details stay in your Claude conversation. The author cannot see them. Anthropic handles your conversations under the terms and privacy settings of your own Claude account: https://www.anthropic.com/legal/privacy
+These details stay in your Claude conversation. The author cannot see them. Anthropic handles your conversations under the terms and privacy settings of your own Claude account. See Anthropic's privacy policy.
 
 If you share details about someone else, such as a client or guest, make sure you are allowed to.
 
@@ -36,4 +36,4 @@ The plugin is not intended for users under 18.
 
 ## Changes and questions
 
-Changes to this policy appear on this page, and its history is public in the repository. For questions, open an issue without personal details: https://github.com/doronsadeh/india-banking-upi/issues
+Changes to this policy appear on this page, and its history is public in the repository. For questions, open an issue in the plugin's GitHub repository, without personal details.

@@ -5,7 +5,7 @@ Checked 27 Dec 2026. Grades as in SKILL.md.
 ## Money just stolen? Do this now
 
 1. **Call the bank, card issuer or wallet company** on the number in its app or on the card, block the account, card and UPI, and get a complaint number.
-2. **Call 1930**, the national cybercrime helpline, or report at **cybercrime.gov.in**. [S] The sooner, the better the chance of a freeze.
+2. **Call 1930**, the national cybercrime helpline, or report on the **National Cyber Crime Reporting Portal**, the government's website for this. [S] Fake copies exist, so once these steps are given, search for the official address and add it. With no search tool, tell them to ask the bank for it on the call, or go to a police station. The sooner, the better the chance of a freeze.
 3. **Write** to the bank with date, amount and reference. Keep screenshots. Do not delete the chat.
 
 **Also:**
@@ -13,7 +13,7 @@ Checked 27 Dec 2026. Grades as in SKILL.md.
 - The account holder makes the calls. Use the number in the bank's app or on the card, never the caller's or one from a web search.
 - If the caller had them add an app or share the screen, take that phone offline and call from another.
 - After the block, change the banking password and UPI PIN from a safe phone.
-- If 1930 does not connect, for example from a foreign number, use the portal. No source found says whether 1930 or the portal works with a foreign number, or which languages the national line speaks (Karnataka's has English, Hindi and Kannada [S]). Ask an Indian friend, host or hotel to help call, with the victim present. If neither works, go to a police station.
+- If 1930 does not connect, for example from a foreign number, use the portal. The portal's own guidance, read as a search extract on 28 Dec 2026, asks for an **Indian mobile number** for a login code. [C] No source found says whether 1930 works from a foreign number, or which languages the national line speaks (Karnataka's has English, Hindi and Kannada [S]). Ask an Indian friend, host or hotel to help call, with the victim present. If neither works, go to a police station.
 - Expect a second scam: people who call offering to "recover" the money for a code or fee.
 
 Then a police report, which insurers and home banks may want. For a foreign card, the home bank's dispute process applies.
@@ -32,7 +32,7 @@ For electronic transactions **on or after 1 January 2027**, at **every type of b
 
 **Already reported to the bank?** Check that every payment is in the complaint, that 1930 or the portal has a report too, and what time the bank recorded the first report. Ask in writing whether any money is frozen, and whether compensation applies.
 
-**No answer:** the bank has 45 days (60 if cross-border) for a fraud claim, while complaints to the RBI Ombudsman generally open after 30 days. [K] Which applies to a fraud claim was not checked, so confirm on cms.rbi.org.in.
+**No answer:** the bank has 45 days (60 if cross-border) for a fraud claim, while complaints to the RBI Ombudsman generally open after 30 days. [K] Which applies to a fraud claim was not checked, so confirm on the RBI's Complaint Management System, its website for these complaints.
 
 **Before 1 January 2027:** older rules apply: zero liability for third-party breaches reported within 3 working days, limited up to 7. [K]
 
@@ -93,7 +93,7 @@ Common causes: visa or passport on file expired, KYC update due, six months pass
 ## Complaints
 
 1. The bank's branch, then its grievance officer. Keep the complaint number.
-2. After 30 days without a proper answer: the RBI Ombudsman, free, at cms.rbi.org.in. [K]
+2. After 30 days without a proper answer: the RBI Ombudsman, free, through the RBI's Complaint Management System website. [K]
 3. UPI: the app first, then the bank. Tourist wallets: the wallet company, then its licensed partner.
 
 A bank's refusal to open an account or give a card is mostly a business decision, so complain about conduct or lack of answer rather than the refusal itself.

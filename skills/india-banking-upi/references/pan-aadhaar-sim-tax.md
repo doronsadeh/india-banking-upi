@@ -8,7 +8,7 @@ Checked 27 Dec 2026. Grades as in SKILL.md.
 - No Indian visa type or minimum stay was found as a condition. A PAN is not a right to work or stay.
 - **Home tax number (TIN)** is compulsory. [S] Name exactly as in the passport, no initials.
 - **Identity:** passport. **Address:** passport, foreign bank statement, or FRRO registration certificate; other foreign papers may need an apostille or Indian embassy stamp. [S] Check the list on the portal used.
-- **Where:** Protean (protean-tinpan.com) or UTIITSL (utiitsl.com). Other sites are paid agents.
+- **Where:** Protean or UTIITSL, the two companies appointed to take PAN applications. Other sites are paid agents, some with look-alike names, so check the company name.
 - **Fee:** one agent quotes about ₹1,017 for a card sent abroad and ₹66 to ₹72 for e-PAN. [S] The portal shows the real fee.
 - **Time:** 10 to 15 working days, plus post. [S]
 - One person, one PAN. A second one is an offence. [K]

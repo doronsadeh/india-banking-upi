@@ -4,58 +4,59 @@ All checked 27 Dec 2026.
 
 **Limits of this check:** the RBI's document server and NPCI's product pages could not be read automatically, so most RBI rules here come from copies, bank documents and search extracts. The seven fraud notices are the exception. Nothing was tested at a branch.
 
+**No web addresses here, on purpose.** Name a source by publisher, title, number and date. To open one, search for its title together with the publisher, and prefer the publisher's own site.
+
 ## Regulator text
 
-| What | Where | How read |
+| Source | Publisher | How it was read |
 |---|---|---|
-| RBI FAQ, Accounts in India by Non-residents (16 Jan 2025) | https://rbidocs.rbi.org.in/rdocs/faqs/PDFs/ACCOUNTRESIDENTS16012025.PDF | Search extract. Open in a real browser |
-| RBI Master Direction, Deposits and Accounts | https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10198 | Copy, updated 2 Sep 2026: https://vijayarajanandassociates.com/fema/law/master-directions/deposits-and-accounts (paras 2.4, 2.5, 4.1 read; 6.3 to 6.12 in summary) |
-| RBI Master Circular on NRO accounts (older) | https://www.iibf.org.in/documents/non-resident-ordy-rupee_nro_account.pdf | Read in full; matches the 2026 summary on visitors |
-| RBI draft wallet rules, 22 Apr 2026, para 11(c) | https://foxmandal.in/wp-content/uploads/2026/04/master-direction-ppi.pdf | Copy read. **Draft** |
-| RBI KYC Directions for commercial banks, 2025 | https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13141 | Search extract |
-| Currency import and export rules, amended Feb 2026 | https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13337&Mode=0 | Search extract |
-| Aadhaar for resident foreigners | https://uidai.gov.in/en/enrolment-and-update and https://uidai.gov.in/images/Form_7_Eng.pdf | Read |
-| Fraud rules from 1 Jan 2027, seven notices of 24 June 2026, RBI/2026-27/167 to 173 | See the list below | **All read on the RBI site** |
-| Form 41, treaty relief | https://www.incometaxindia.gov.in/documents/d/guest/form-41-faqs | Search extract |
+| FAQ, Accounts in India by Non-residents, 16 Jan 2025 | Reserve Bank of India (RBI) | Search extract. Open in a real browser |
+| Master Direction, Deposits and Accounts | RBI | Copy by the accountants Vijaya Rajan and Associates, updated 2 Sep 2026 (paras 2.4, 2.5, 4.1 read; 6.3 to 6.12 in summary) |
+| Master Circular on Non-Resident Ordinary Rupee (NRO) accounts, older | RBI, copy at the Indian Institute of Banking and Finance | Read in full; matches the 2026 summary on visitors |
+| Draft Master Direction on Prepaid Payment Instruments, 22 Apr 2026, para 11(c) | RBI | Copy by the law firm Fox Mandal read. **Draft** |
+| KYC Directions for commercial banks, 2025 | RBI | Search extract |
+| Currency import and export rules, amended Feb 2026 | RBI | Search extract |
+| Aadhaar enrolment pages, and Form 7 for resident foreigners | UIDAI, the Aadhaar authority | Read |
+| Fraud rules from 1 Jan 2027, seven notices of 24 June 2026 | RBI | See the list below. **All read on the RBI site** |
+| Form 41 FAQs, treaty relief | Income Tax Department | Search extract |
+| Changing rupees back, older text | RBI | Search extract |
 
-**Fraud notices by bank type** (same customer rules; link the one that fits the person's bank):
+**Fraud notices by bank type**, all dated 24 June 2026 (same customer rules; name the one that fits the person's bank). The commercial bank one is titled "Commercial Banks – Responsible Business Conduct, Third Amendment Directions, 2026"; the others were noted by number only:
 
-- Commercial, 167: https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543
-- Small finance, 168: https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13544
-- Payments, 169: https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13545
-- Local area, 170: https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13546
-- Regional rural, 171: https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13547
-- Urban co-operative, 172: https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13548
-- Rural co-operative, 173: https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13549
+| Bank type | RBI notice number |
+|---|---|
+| Commercial | RBI/2026-27/167 |
+| Small finance | RBI/2026-27/168 |
+| Payments | RBI/2026-27/169 |
+| Local area | RBI/2026-27/170 |
+| Regional rural | RBI/2026-27/171 |
+| Urban co-operative | RBI/2026-27/172 |
+| Rural co-operative | RBI/2026-27/173 |
 
 ## Banks and wallets
 
-- Canara, foreign tourist form: https://www.canarabank.bank.in/documents/d/guest/account-opening-form-for-foriegn-tourists
-- Canara, NRI bulletin Nov 2025, "Accounts of foreign nationals in India": https://www.canarabank.bank.in/documents/d/guest/nri-news-bulletin-november-2025
-- Canara, NRO account: https://www.canarabank.bank.in/nro-account
-- Kalupur Bank, forex FAQ: https://kalupur.bank.in/faqscategory/foriegn-exchange-department/
-- Deutsche Bank India, FEMA residence: https://www.deutsche.bank.in/en/nri-banking/non-resident-connect/fema-residential-status.html
-- RBL, UPI on foreign numbers: https://www.rbl.bank.in/nri-banking/money-transfer/upi-access-for-nris
-- Kotak 811 deposit card: https://www.kotak811.bank.in/credit-cards/811-dream-different-credit-card-against-fd
-- ICICI NRI credit card FAQ: https://www.icici.bank.in/nri-banking/cards/credit-card/faqs
-- ICICI tax on NRO interest: https://www.icici.bank.in/nri-banking/new-tds-guidelines
-- CheqUPI: https://chequpi.com/faqs/ , https://chequpi.com/our-locations , https://chequpi.com/terms-and-conditions/
-- Mony: https://havemony.com/terms-and-conditions , https://www.havemony.com/cancellation-and-refunds
+- Canara Bank: account opening form for foreign tourists; NRI bulletin, November 2025, "Accounts of foreign nationals in India"; NRO account page
+- Kalupur Bank: foreign exchange department FAQ
+- Deutsche Bank India: FEMA residential status page
+- RBL Bank: UPI access for NRIs (foreign numbers)
+- Kotak 811: Dream Different credit card against a fixed deposit
+- ICICI Bank: NRI credit card FAQ; new TDS guidelines (tax on NRO interest)
+- CheqUPI: FAQ, locations page, terms and conditions
+- Mony: terms and conditions, cancellation and refunds page
 
 ## Secondary
 
-- NPCI on who may use the tourist wallet: https://npci.org.in/what-we-do/upi-one-world (G20; search extract), and its July 2024 release on all countries: https://www.prnewswire.com/de/pressemitteilungen/upi-one-world-wallet-service-jetzt-fur-alle-internationalen-reisenden-verfugbar-die-indien-besuchen-302204571.html (search extract)
-- UPI One World overview: https://wise.com/in/blog/upi-one-world
-- Current and draft wallet rules compared: https://corporate.cyrilamarchandblogs.com/2026/06/fig-paper-no-60-comparative-analysis-comparative-analysis-master-direction-on-prepaid-payment-instrument-2021-and-draft-directions-on-prepaid-payment-instrument-2026/
-- UPI for NRIs, 19-country report: https://nriinformation.com/banking/upi-for-nris
-- Karnataka High Court ruling: https://www.legal500.com/intelligence/india/finance-and-banking/decoding-fema-residencywhy-the-182-day-requirement-cannot-be-read-in-isolation
-- PAN rules: https://www.legal500.com/intelligence/india/tax/decoding-pan-amendments-in-the-new-income-tax-regime
-- PAN or Form 97, by transaction: https://www.caclubindia.com/news/new-income-tax-forms-97-98-replace-form-60-61-from-april-2026-26415.asp
-- Form 95: https://www.pancardnri.com/pan-application-forms-guide.html and https://www.whytecroftford.com/foreign-citizen-pan-card-non-oci-guide-to-form-95-2026/
-- Fraud rules from 1 Jan 2027, summary: https://www.corplawupdates.in/updates/rbi-fraudulent-ebt-customer-protection-compensation-directions
-- SIM: https://chequpi.com/blog/comparisons/esim-and-sim-cards-for-tourists-india/
-- ATM fees: https://www.you.co/sg/blog/india-atm-withdrawal-guide/
-- Changing rupees back: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4357 (older RBI text, search extract)
+- NPCI, UPI One World page: who may use the tourist wallet (G20; search extract). NPCI press release, July 2024: extended to all inbound international travellers (search extract)
+- Wise India blog: UPI One World overview
+- Cyril Amarchand Mangaldas blog, FIG Paper No. 60, June 2026: current and draft wallet rules compared
+- NRI Information: UPI for NRIs, the 19-country report
+- Legal500, "Decoding FEMA residency: why the 182-day requirement cannot be read in isolation": the Karnataka High Court ruling
+- Legal500, "Decoding PAN amendments in the new income tax regime"
+- CAclubindia: new Forms 97 and 98 replace Forms 60 and 61 from April 2026, by transaction
+- PANcardNRI, PAN application forms guide, and Whytecroft Ford, foreign citizen guide to Form 95, 2026
+- Corporate Law Updates: summary of the fraud rules from 1 Jan 2027
+- CheqUPI blog: eSIM and SIM cards for tourists
+- YouTrip Singapore blog: India ATM withdrawal guide
 
 ## Recheck list, most likely to change first
 
@@ -80,6 +81,6 @@ All checked 27 Dec 2026.
 
 ## Not established
 
-Which banks besides Canara open tourist accounts in practice; whether UPI is switched on for tourist NRO accounts; any bank's credit card policy for foreign citizens; whether non-Indian-origin NRO holders can use UPI with a foreign number; IDFC and NamasPay wallet terms; official PAN fee for foreigners; how banks treat foreigners' fraud claims in practice; whether tourist wallets accept Israeli passports; what happens to a wallet when the visa ends; whether 1930 and the cybercrime portal work with a foreign number. Say so when asked.
+Which banks besides Canara open tourist accounts in practice; whether UPI is switched on for tourist NRO accounts; any bank's credit card policy for foreign citizens; whether non-Indian-origin NRO holders can use UPI with a foreign number; IDFC and NamasPay wallet terms; official PAN fee for foreigners; how banks treat foreigners' fraud claims in practice; whether tourist wallets accept Israeli passports; what happens to a wallet when the visa ends; whether 1930 works from a foreign number. Say so when asked.
 
 When you confirm that something here has changed, tell the user so this skill can be updated.
