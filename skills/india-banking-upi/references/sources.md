@@ -41,7 +41,7 @@ All checked 27 Dec 2026.
 - RBL Bank: UPI access for NRIs (foreign numbers)
 - Kotak 811: Dream Different credit card against a fixed deposit
 - ICICI Bank: NRI credit card FAQ; new TDS guidelines (tax on NRO interest)
-- CheqUPI: FAQ, locations page, terms and conditions; written reply to an enquiry about Israeli passports, Goa, fees and visa expiry, seen 28 Dec 2026
+- CheqUPI: FAQ, locations page, terms and conditions; written reply to an enquiry about Israeli passports, Goa, fees and visa expiry, seen 28 Dec 2026; second reply on payment limits, seen 28 Dec 2026
 - Mony: terms and conditions, cancellation and refunds page
 
 ## Secondary
