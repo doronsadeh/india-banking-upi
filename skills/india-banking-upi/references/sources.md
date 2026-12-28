@@ -41,7 +41,7 @@ All checked 27 Dec 2026.
 - RBL Bank: UPI access for NRIs (foreign numbers)
 - Kotak 811: Dream Different credit card against a fixed deposit
 - ICICI Bank: NRI credit card FAQ; new TDS guidelines (tax on NRO interest)
-- CheqUPI: FAQ, locations page, terms and conditions
+- CheqUPI: FAQ, locations page, terms and conditions; written reply to an enquiry about Israeli passports, Goa, fees and visa expiry, seen 28 Dec 2026
 - Mony: terms and conditions, cancellation and refunds page
 
 ## Secondary
@@ -74,13 +74,13 @@ All checked 27 Dec 2026.
 | Business visa account | Resident account (Canara) / resident only with purpose and over 182 days last financial year (High Court, as reported) / resident from arrival (Deutsche) | Give the bank the facts, get its answer in writing |
 | Who may use a tourist wallet | G20 (older rule, NPCI page, CheqUPI homepage) / all countries (NPCI release, July 2024) / all but 17 countries (CheqUPI FAQ) / everyone (draft) | The app's answer for that passport |
 | Wallet check | In person (CheqUPI FAQ, draft) / video possible (partner's terms) | Plan for in person |
-| CheqUPI loading fee | About 4% / 2.95% plus tax | Budget 4% |
+| CheqUPI loading fee | 4% (FAQ and written reply) / 2.95% plus tax (article) | 4% |
 | Bangladeshi nationals | Visa and residential permit (RBI) / RBI approval for "ownership" (Canara) | Ask the bank first |
 | Tourist account past 6 months | FRRO registration / RBI permission | Treat 6 months as the end |
 | Foreign numbers on UPI | 12 countries / 31 | 12 unless the bank confirms |
 
 ## Not established
 
-Which banks besides Canara open tourist accounts in practice; whether UPI is switched on for tourist NRO accounts; any bank's credit card policy for foreign citizens; whether non-Indian-origin NRO holders can use UPI with a foreign number; IDFC and NamasPay wallet terms; official PAN fee for foreigners; how banks treat foreigners' fraud claims in practice; whether tourist wallets accept Israeli passports; what happens to a wallet when the visa ends; whether 1930 works from a foreign number. Say so when asked.
+Which banks besides Canara open tourist accounts in practice; whether UPI is switched on for tourist NRO accounts; any bank's credit card policy for foreign citizens; whether non-Indian-origin NRO holders can use UPI with a foreign number; IDFC and NamasPay wallet terms; official PAN fee for foreigners; how banks treat foreigners' fraud claims in practice; whether tourist wallets other than CheqUPI accept Israeli passports, and whether CheqUPI ever refuses one at the check; what happens to a Mony wallet when the visa ends, and how long CheqUPI takes to refund a blocked one; whether 1930 works from a foreign number. Say so when asked.
 
 When you confirm that something here has changed, tell the user so this skill can be updated.

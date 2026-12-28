@@ -1,6 +1,6 @@
 # UPI for foreigners
 
-UPI is India's instant phone payment system: scan a QR code, enter a PIN. Checked 27 Dec 2026. Grades as in SKILL.md.
+UPI is India's instant phone payment system: scan a QR code, enter a PIN. Checked 27 Dec 2026, CheqUPI's reply 28 Dec. Grades as in SKILL.md.
 
 ## Three routes
 
@@ -23,17 +23,18 @@ A prepaid rupee wallet with a UPI ID. No Indian bank account needed.
 - at most ₹5,00,000 spent a month
 - closed when the visa expires, with the balance returned to source, possibly in foreign currency
 
-**When the visa ends, today:** neither CheqUPI's nor Mony's pages say what happens to the wallet. Tell people to spend or withdraw the balance before the visa ends.
+**When the visa ends, today:** CheqUPI says the wallet **may be blocked**, and that its support can then be asked by email to refund the balance to the card that loaded it. [B, written reply to an enquiry, seen 28 Dec 2026] Mony's pages do not say. Tell people to spend the balance, or ask for a refund, before the visa ends. **Under two weeks left:** a refund (8 to 10 business days at CheqUPI) may arrive after the visa ends, so stop loading, spend what is needed anyway, and ask for the rest back in the app now. Not found: how long a refund takes once a wallet is blocked, whether the loading fee comes back, or whether a visa extension keeps the wallet open. Ask the company.
 
 NPCI, which runs UPI, announced in July 2024 that the wallet was open to visitors from all countries, with a footnote that was not read. [S] Its own page still says G20. [S] Each app decides, so rely on its answer for that passport.
 
 **Providers seen** (not endorsements; details are the company's own claims):
 
 - **CheqUPI** (Terrafin, with Transcorp) [B]
-  - Nationality: its FAQ excludes Afghanistan, Central African Republic, DR Congo, Guinea-Bissau, Haiti, Iraq, Lebanon, Libya, Mali, Somalia, South Sudan, Sudan, North Korea, Yemen, Myanmar, Iran and Pakistan. Its homepage says only G20 citizens and NRIs are allowed, with the EU counted as one. Ask before relying on it.
+  - Nationality: its FAQ excludes Afghanistan, Central African Republic, DR Congo, Guinea-Bissau, Haiti, Iraq, Lebanon, Libya, Mali, Somalia, South Sudan, Sudan, North Korea, Yemen, Myanmar, Iran and Pakistan. Its homepage says only G20 citizens and NRIs are allowed, with the EU counted as one. **Israeli citizens:** its written reply (seen 28 Dec 2026) says they can register with their foreign mobile number, but activation depends on eligibility and passing the passport check. So likely, not guaranteed.
+  - Visa: the same reply says tourist e-visas and business visas face the same check.
   - Contact, from its FAQ: +91 72044 58787 (call or WhatsApp), 9:00 to 21:00 India time on weekdays, 10:00 to 19:00 at weekends, in English. Its terms give other numbers, so confirm on the website.
-  - Check: original passport, visa and arrival stamp, at a branch or by an agent who comes to you, in about 30 cities and towns. The locations page includes Delhi, Mumbai, Bengaluru, Chennai, Goa, Jaipur, Rishikesh, Varanasi, Dharamshala, Kochi, Pune, Hyderabad, Kolkata and Mysore.
-  - Loading fee: about 4% in the FAQ, 2.95% plus tax in an article. No fee per payment.
+  - Check: original passport, visa and arrival stamp, at a branch or by an agent who comes to you, in about 30 cities and towns. The locations page includes Delhi, Mumbai, Bengaluru, Chennai, Goa, Jaipur, Rishikesh, Varanasi, Dharamshala, Kochi, Pune, Hyderabad, Kolkata and Mysore. **Goa:** there is no Transcorp branch, but someone comes to you, free of charge (same reply).
+  - Loading fee: 4% with a foreign credit or debit card, in the FAQ and the same reply; an older article says 2.95% plus tax. The app shows the fee before you confirm. No fee per payment.
   - Limits: only ₹5,000 can be **loaded** in the first 24 hours, so that is the real limit on day one. **Payments** by tourists are capped at ₹50,000 for the first 24 hours on Android or 72 on iPhone, with at most 5 payments in the first 24 hours. Then ₹1,00,000 a day and 25 payments in 24 hours. Up to ₹5,00,000 loading a month.
   - Phone: a foreign number works; no Indian SIM needed.
   - No cash withdrawal, no subscriptions, no payments to people.
@@ -42,13 +43,13 @@ NPCI, which runs UPI, announced in July 2024 that the wallet was open to visitor
 - **IDFC FIRST Bank** and **NamasPay**: named in guides [S]; terms not found.
 
 **Steps**
-1. Ask the app about nationality, fee and city, then register with the home number. Before flying is best.
+1. Ask the app about nationality, fee and city, then register with the home number. Before flying is best. Check the days allowed on the visa too: some e-tourist visas allow only 30.
 2. Book the passport check for the first day or two. Keep the arrival stamp. **Already in India?** Start now: CheqUPI's check needs the arrival stamp, so it happens in India anyway. Keep the home SIM active for its codes.
 3. Load a small amount and pay for something small. Load more after the first-day limit ends.
 4. Ask the home bank what it charges on the load: some treat wallet loads as cash advances. [K]
 5. In the last two weeks load only what will be spent, so the wallet stays usable and little is left to refund. Ask for any large leftover early. Whether the wallet still pays after a refund request was not found, so ask. Keep the app and the home card active until it arrives.
 
-**If the wallet refuses the passport** (likely enough for a country outside the G20 that is not on the FAQ's exclusion list either, such as Israel, which is not in the G20 and where no page read gives a yes or no; its flag in a CheqUPI homepage picture is not an answer): get the answer in writing, before flying if possible, try another provider, and otherwise plan on foreign cards plus ATM cash. A bank account only for UPI is rarely worth it.
+**If the wallet refuses the passport** (possible for a country outside the G20, even one not on the FAQ's exclusion list): get the answer in writing, before flying if possible, try another provider, and otherwise plan on foreign cards plus ATM cash. A bank account only for UPI is rarely worth it.
 
 **A 4% loading fee is real money.** For big bills such as hotels, a foreign card with no foreign fee is often cheaper. Use the wallet for shops, rickshaws and cafés.
 
