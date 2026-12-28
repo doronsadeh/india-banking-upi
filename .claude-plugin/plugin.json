@@ -1,8 +1,8 @@
 {
   "name": "india-banking-upi",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Unofficial guide to banking and payments in India for foreigners: accounts, UPI, cards, cash, PAN, closing up and fraud. Not financial, tax or legal advice: check with the bank or a chartered accountant.",
-  "author": { "name": "Doron Sadeh" },
+  "author": { "name": "Doron Sadeh", "url": "https://github.com/doronsadeh" },
   "license": "MIT",
   "keywords": ["india", "banking", "upi", "nro", "expat", "travel"]
 }
